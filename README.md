@@ -43,3 +43,7 @@ sessionStorage.getItem('a')
 sessionStorage.removeItem('a')
 sessionStorage.clean() // only clean add storagePrefix and skip sessionStorageWhiteList (只会清除添加了storagePrefix值的前缀,会跳过sessionStorageWhiteList白名单里的值)
 ```
+
+## 许可证
+
+本项目的原创代码和文档采用 [MITNC-1.0](LICENSE)。
